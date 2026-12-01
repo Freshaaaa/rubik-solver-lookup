@@ -1,0 +1,1 @@
+{"description":"A Rubik's Cube solver for make.fun: Kociemba's two-phase algorithm that keeps searching for shorter solutions instead of stopping at the first one, beating the house baseline.","license":"MIT","name":"rubik-solver","private":true,"type":"module","version":"1.0.0"}
